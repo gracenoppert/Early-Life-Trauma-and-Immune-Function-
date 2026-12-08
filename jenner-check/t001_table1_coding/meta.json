@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table1_coding",
+  "source_file": "Table1Coding_V1.sas",
+  "source_blob_sha": "b24a3bceadcc1ba6a635e68b60d270deb93f0619",
+  "source_commit": "5a2b90a8ba305b868e70df38ca9565fd46af8920",
+  "notes": "Table 1 coding: weighted SURVEYMEANS of the biomarkers and covariates, overall and by parental death. Mock 30-row stand-in for the restricted HRS file; libname/set line replaced, analysis steps unchanged; the by-separation and race-stratified means steps are not part of this bundle."
+}

@@ -1,0 +1,155 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /**Table 1 Coding: Life Histories Manuscript****/
+5
+6
+7
+8
+9          /* mock stand-in for the restricted HRS file hrs.lh_full_2022 */
+10         data lh;
+11         input ln_cmv ln_crp ln_tnf ln_il6 R13AGEY_B R13SHLTC R13HLTC R13CONDE R13ADLC R13BMI PVBSWGTR eligiblev2 pdeath_bin psep_bin RAgender race_eth parent_ed edu smoke;
+12         datalines;
+43         ;
+44         run;
+NOTE: DATA WORK.LH
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.LH has 30 observations and 19 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+45
+46         proc contents data=lh;
+47         run;
+NOTE: PROC CONTENTS data=WORK.LH
+
+48
+49
+50         /*Formats*/
+51
+52
+53         proc format; value maritalf
+54         0 = "Married/Partnerned"
+55         1 = "Separated/Divorced"
+56         2 = "Widow"
+57         3 = "Never Married";
+58         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format MARITALF has been output.
+59
+60         proc format;
+61         value mlrf 0 = "Low"
+62         1 = "Medium"
+63         2 = "High" ;
+64         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format MLRF has been output.
+65
+66         proc format; value smokef
+67         0 = "Never Smoker"
+68         1 = "Former Smoker"
+69         2 = "Current Smoker";
+70         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format SMOKEF has been output.
+71
+72
+73         proc format;
+74         value genderf
+75         1 = "Male"
+76         2= "Female" ;
+77         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format GENDERF has been output.
+78
+79         proc format; value chld_healthf
+80         1 = "Excellent"
+81         2 = "V Good"
+82         3 = "Good"
+83         4 = "Fair"
+84         5 = "Poor"
+85         ;
+86         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format CHLD_HEALTHF has been output.
+87
+88
+89
+90         proc format;
+91
+92         value educf 0 = 'Less than HS'
+93         			1 = 'HS grad'
+94         			2 = 'Some college'
+95         			3 = 'College grad and above' ;
+96         value genderf
+97         1 = "Male"
+98         2= "Female" ;
+99
+100        value racef
+101        0 = "Non-Hispanic White"
+102        1 = "Non-Hispanic Black"
+103        2 = "Hispanic"
+104        3 = "Other Race" ;
+105
+106        value parentedf  0 = '8 Years or Less'
+107        				1= '9-11 Years'
+108        				2 = 'HS Graduate'
+109        				3 = 'Greater than HS\' ;
+110        run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format EDUCF has been output.
+NOTE: Format GENDERF has been output.
+NOTE: Format RACEF has been output.
+NOTE: Format PARENTEDF has been output.
+111
+112
+113
+114        proc freq data=lh;
+115        format RAgender genderf. race_eth racef. edu educf. smoke smokef. parent_ed parentedf. ;
+116        table  pdeath_bin*( psep_bin RAgender race_eth parent_ed edu smoke)/ missing;
+117        where eligiblev2 = 1;
+118        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+119
+120        proc freq data=lh;
+121        format RAgender genderf. race_eth racef. edu educf. smoke smokef. parent_ed parentedf. ;
+122        table  psep_bin*( pdeath_bin RAgender race_eth parent_ed edu smoke)/ missing;
+123        where eligiblev2 = 1;
+124        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+125
+126
+127
+128        /*Race-Stratified Table*/
+129        ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+130        proc surveymeans data=lh mean  nobs nmiss ;
+131        format race_eth racef.;
+132        weight PVBSWGTR;
+133        var  ln_cmv ln_crp ln_tnf ln_il6  ;
+134        where race_eth = 3 and eligibleV2= 1;
+135        run;
+NOTE: PROC SURVEYMEANS data=WORK.LH
+
+136
+137
+138
+139        proc freq data=lh;
+140        format  race_eth racef. edu educf. smoke smokef. parent_ed parentedf. ;
+141        table  race_eth*(pdeath_bin psep_bin) / missing  ;
+142        where eligibleV2 = 1;
+143        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+144

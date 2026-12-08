@@ -1,0 +1,18 @@
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                              p_death    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                                    0           6       20.00             6        20.00
+                                    1          14       46.67            20        66.67
+                                    2           8       26.67            28        93.33
+                                    3           2        6.67            30       100.00
+
+                                                                 Cumulative    Cumulative
+                               p_sep    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                   0          11       36.67            11        36.67
+                                   1          12       40.00            23        76.67
+                                   2           7       23.33            30       100.00

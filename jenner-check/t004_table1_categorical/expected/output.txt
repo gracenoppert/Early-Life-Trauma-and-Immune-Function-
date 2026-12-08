@@ -1,0 +1,432 @@
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.LH                Observations          30
+                          Member Type          DATA                   Variables             19
+                          Engine               PARQUET                Indexes               0
+                          Created              12/08/2026 17:39:24    Deleted Observations  0
+                          Last Modified        12/08/2026 17:39:24    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+  Filename           /tmp/work/r_7c5acb3a5bc64e359352e9d27401185d/work/df52ecb1-558b-4cb6-84d9-0d60508e146e/lh.parquet
+  Release Created    1.5.137
+  Host Created       LINUX
+  Inode Number       15534946
+  Access Permission  rw-r--r--
+  File Size (bytes)  12878
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                             #    Variable      Type    Len
+
+                                            18    edu           Num       8
+                                            12    eligiblev2    Num       8
+                                             1    ln_cmv        Num       8
+                                             2    ln_crp        Num       8
+                                             4    ln_il6        Num       8
+                                             3    ln_tnf        Num       8
+                                            17    parent_ed     Num       8
+                                            13    pdeath_bin    Num       8
+                                            14    psep_bin      Num       8
+                                            11    PVBSWGTR      Num       8
+                                             9    R13ADLC       Num       8
+                                             5    R13AGEY_B     Num       8
+                                            10    R13BMI        Num       8
+                                             8    R13CONDE      Num       8
+                                             7    R13HLTC       Num       8
+                                             6    R13SHLTC      Num       8
+                                            16    race_eth      Num       8
+                                            15    RAgender      Num       8
+                                            19    smoke         Num       8
+
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     2
+
+                                                   The FREQ Procedure
+
+                                            Table of pdeath_bin by psep_bin
+
+                                          pdeath_bin     psep_bin
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      6 |      7 |     13
+                                                   |  24.00 |  28.00 |  52.00
+                                                   |  46.15 |  53.85 |
+                                                   |  66.67 |  43.75 |
+                                          ---------+--------+--------+
+                                                 1 |      3 |      9 |     12
+                                                   |  12.00 |  36.00 |  48.00
+                                                   |  25.00 |  75.00 |
+                                                   |  33.33 |  56.25 |
+                                          ---------+--------+--------+
+                                          Total           9       16       25
+                                                      36.00    64.00   100.00
+
+
+                                            Table of pdeath_bin by RAgender
+
+                                          pdeath_bin     RAgender
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Male    |Female  |  Total
+                                          ---------+--------+--------+
+                                                 0 |      7 |      6 |     13
+                                                   |  28.00 |  24.00 |  52.00
+                                                   |  53.85 |  46.15 |
+                                                   |  53.85 |  50.00 |
+                                          ---------+--------+--------+
+                                                 1 |      6 |      6 |     12
+                                                   |  24.00 |  24.00 |  48.00
+                                                   |  50.00 |  50.00 |
+                                                   |  46.15 |  50.00 |
+                                          ---------+--------+--------+
+                                          Total          13       12       25
+                                                      52.00    48.00   100.00
+
+
+                                            Table of pdeath_bin by race_eth
+
+                                 pdeath_bin     race_eth
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |Non-Hisp|Non-Hisp|Hispanic|Other Ra|  Total
+                                          |anic Whi|anic Bla|        |ce      |
+                                          |te      |ck      |        |        |
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      3 |      2 |      5 |      3 |     13
+                                          |  12.00 |   8.00 |  20.00 |  12.00 |  52.00
+                                          |  23.08 |  15.38 |  38.46 |  23.08 |
+                                          |  42.86 | 100.00 |  50.00 |  50.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      4 |      0 |      5 |      3 |     12
+                                          |  16.00 |   0.00 |  20.00 |  12.00 |  48.00
+                                          |  33.33 |   0.00 |  41.67 |  25.00 |
+                                          |  57.14 |   0.00 |  50.00 |  50.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           7        2       10        6       25
+                                             28.00     8.00    40.00    24.00   100.00
+
+
+                                            Table of pdeath_bin by parent_ed
+
+                                 pdeath_bin     parent_ed
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |8 Years |9-11 Yea|HS Gradu|Greater |  Total
+                                          |or Less |rs      |ate     |than HS\|
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      1 |      3 |      4 |      5 |     13
+                                          |   4.00 |  12.00 |  16.00 |  20.00 |  52.00
+                                          |   7.69 |  23.08 |  30.77 |  38.46 |
+                                          |  33.33 |  42.86 |  57.14 |  62.50 |
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      2 |      4 |      3 |      3 |     12
+                                          |   8.00 |  16.00 |  12.00 |  12.00 |  48.00
+                                          |  16.67 |  33.33 |  25.00 |  25.00 |
+                                          |  66.67 |  57.14 |  42.86 |  37.50 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           3        7        7        8       25
+                                             12.00    28.00    28.00    32.00   100.00
+
+
+                                               Table of pdeath_bin by edu
+
+                                 pdeath_bin     edu
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |Less tha|HS grad |Some col|College |  Total
+                                          |n HS    |        |lege    |grad and|
+                                          |        |        |        | above  |
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      4 |      6 |      1 |      2 |     13
+                                          |  16.00 |  24.00 |   4.00 |   8.00 |  52.00
+                                          |  30.77 |  46.15 |   7.69 |  15.38 |
+                                          |  44.44 |  66.67 | 100.00 |  33.33 |
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      5 |      3 |      0 |      4 |     12
+                                          |  20.00 |  12.00 |   0.00 |  16.00 |  48.00
+                                          |  41.67 |  25.00 |   0.00 |  33.33 |
+                                          |  55.56 |  33.33 |   0.00 |  66.67 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           9        9        1        6       25
+                                             36.00    36.00     4.00    24.00   100.00
+
+
+                                              Table of pdeath_bin by smoke
+
+                                      pdeath_bin     smoke
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |Never Sm|Former S|Current |  Total
+                                               |oker    |moker   |Smoker  |
+                                      ---------+--------+--------+--------+
+                                             0 |      6 |      4 |      3 |     13
+                                               |  24.00 |  16.00 |  12.00 |  52.00
+                                               |  46.15 |  30.77 |  23.08 |
+                                               |  66.67 |  40.00 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                             1 |      3 |      6 |      3 |     12
+                                               |  12.00 |  24.00 |  12.00 |  48.00
+                                               |  25.00 |  50.00 |  25.00 |
+                                               |  33.33 |  60.00 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                      Total           9       10        6       25
+                                                  36.00    40.00    24.00   100.00
+
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     3
+
+                                                   The FREQ Procedure
+
+                                            Table of psep_bin by pdeath_bin
+
+                                          psep_bin     pdeath_bin
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      6 |      3 |      9
+                                                   |  24.00 |  12.00 |  36.00
+                                                   |  66.67 |  33.33 |
+                                                   |  46.15 |  25.00 |
+                                          ---------+--------+--------+
+                                                 1 |      7 |      9 |     16
+                                                   |  28.00 |  36.00 |  64.00
+                                                   |  43.75 |  56.25 |
+                                                   |  53.85 |  75.00 |
+                                          ---------+--------+--------+
+                                          Total          13       12       25
+                                                      52.00    48.00   100.00
+
+
+                                             Table of psep_bin by RAgender
+
+                                          psep_bin     RAgender
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Male    |Female  |  Total
+                                          ---------+--------+--------+
+                                                 0 |      3 |      6 |      9
+                                                   |  12.00 |  24.00 |  36.00
+                                                   |  33.33 |  66.67 |
+                                                   |  23.08 |  50.00 |
+                                          ---------+--------+--------+
+                                                 1 |     10 |      6 |     16
+                                                   |  40.00 |  24.00 |  64.00
+                                                   |  62.50 |  37.50 |
+                                                   |  76.92 |  50.00 |
+                                          ---------+--------+--------+
+                                          Total          13       12       25
+                                                      52.00    48.00   100.00
+
+
+                                             Table of psep_bin by race_eth
+
+                                 psep_bin     race_eth
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |Non-Hisp|Non-Hisp|Hispanic|Other Ra|  Total
+                                          |anic Whi|anic Bla|        |ce      |
+                                          |te      |ck      |        |        |
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      2 |      2 |      4 |      1 |      9
+                                          |   8.00 |   8.00 |  16.00 |   4.00 |  36.00
+                                          |  22.22 |  22.22 |  44.44 |  11.11 |
+                                          |  28.57 | 100.00 |  40.00 |  16.67 |
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      5 |      0 |      6 |      5 |     16
+                                          |  20.00 |   0.00 |  24.00 |  20.00 |  64.00
+                                          |  31.25 |   0.00 |  37.50 |  31.25 |
+                                          |  71.43 |   0.00 |  60.00 |  83.33 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           7        2       10        6       25
+                                             28.00     8.00    40.00    24.00   100.00
+
+
+                                             Table of psep_bin by parent_ed
+
+                                 psep_bin     parent_ed
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |8 Years |9-11 Yea|HS Gradu|Greater |  Total
+                                          |or Less |rs      |ate     |than HS\|
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      1 |      2 |      3 |      3 |      9
+                                          |   4.00 |   8.00 |  12.00 |  12.00 |  36.00
+                                          |  11.11 |  22.22 |  33.33 |  33.33 |
+                                          |  33.33 |  28.57 |  42.86 |  37.50 |
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      2 |      5 |      4 |      5 |     16
+                                          |   8.00 |  20.00 |  16.00 |  20.00 |  64.00
+                                          |  12.50 |  31.25 |  25.00 |  31.25 |
+                                          |  66.67 |  71.43 |  57.14 |  62.50 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           3        7        7        8       25
+                                             12.00    28.00    28.00    32.00   100.00
+
+
+                                                Table of psep_bin by edu
+
+                                 psep_bin     edu
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |Less tha|HS grad |Some col|College |  Total
+                                          |n HS    |        |lege    |grad and|
+                                          |        |        |        | above  |
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      3 |      4 |      1 |      1 |      9
+                                          |  12.00 |  16.00 |   4.00 |   4.00 |  36.00
+                                          |  33.33 |  44.44 |  11.11 |  11.11 |
+                                          |  33.33 |  44.44 | 100.00 |  16.67 |
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      6 |      5 |      0 |      5 |     16
+                                          |  24.00 |  20.00 |   0.00 |  20.00 |  64.00
+                                          |  37.50 |  31.25 |   0.00 |  31.25 |
+                                          |  66.67 |  55.56 |   0.00 |  83.33 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           9        9        1        6       25
+                                             36.00    36.00     4.00    24.00   100.00
+
+
+                                               Table of psep_bin by smoke
+
+                                      psep_bin     smoke
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |Never Sm|Former S|Current |  Total
+                                               |oker    |moker   |Smoker  |
+                                      ---------+--------+--------+--------+
+                                             0 |      1 |      5 |      3 |      9
+                                               |   4.00 |  20.00 |  12.00 |  36.00
+                                               |  11.11 |  55.56 |  33.33 |
+                                               |  11.11 |  50.00 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                             1 |      8 |      5 |      3 |     16
+                                               |  32.00 |  20.00 |  12.00 |  64.00
+                                               |  50.00 |  31.25 |  18.75 |
+                                               |  88.89 |  50.00 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                      Total           9       10        6       25
+                                                  36.00    40.00    24.00   100.00
+
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     4
+
+
+                                               The SURVEYMEANS Procedure
+
+     Data Summary
+
+     Number of Observations              6
+     Sum of Weights                      33415.4
+
+Statistics
+Variable                N    N Miss            Mean  Std Error of Mean
+----------------------------------------------------------------------
+ln_cmv                  6         0        3.962723           0.542056
+ln_crp                  6         0        1.216008           0.319836
+ln_tnf                  6         0        6.688364           0.090128
+ln_il6                  6         0        1.528926           0.208700
+----------------------------------------------------------------------
+
+
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     5
+
+                                                   The FREQ Procedure
+
+                                            Table of race_eth by pdeath_bin
+
+                                      race_eth           pdeath_bin
+
+                                      Frequency         |
+                                      Percent           |
+                                      Row Pct           |
+                                      Col Pct           |       0|       1|  Total
+                                      ------------------+--------+--------+
+                                      Non-Hispanic White|      3 |      4 |      7
+                                                        |  12.00 |  16.00 |  28.00
+                                                        |  42.86 |  57.14 |
+                                                        |  23.08 |  33.33 |
+                                      ------------------+--------+--------+
+                                      Non-Hispanic Black|      2 |      0 |      2
+                                                        |   8.00 |   0.00 |   8.00
+                                                        | 100.00 |   0.00 |
+                                                        |  15.38 |   0.00 |
+                                      ------------------+--------+--------+
+                                      Hispanic          |      5 |      5 |     10
+                                                        |  20.00 |  20.00 |  40.00
+                                                        |  50.00 |  50.00 |
+                                                        |  38.46 |  41.67 |
+                                      ------------------+--------+--------+
+                                      Other Race        |      3 |      3 |      6
+                                                        |  12.00 |  12.00 |  24.00
+                                                        |  50.00 |  50.00 |
+                                                        |  23.08 |  25.00 |
+                                      ------------------+--------+--------+
+                                      Total                   13       12       25
+                                                           52.00    48.00   100.00
+
+
+                                             Table of race_eth by psep_bin
+
+                                      race_eth           psep_bin
+
+                                      Frequency         |
+                                      Percent           |
+                                      Row Pct           |
+                                      Col Pct           |       0|       1|  Total
+                                      ------------------+--------+--------+
+                                      Non-Hispanic White|      2 |      5 |      7
+                                                        |   8.00 |  20.00 |  28.00
+                                                        |  28.57 |  71.43 |
+                                                        |  22.22 |  31.25 |
+                                      ------------------+--------+--------+
+                                      Non-Hispanic Black|      2 |      0 |      2
+                                                        |   8.00 |   0.00 |   8.00
+                                                        | 100.00 |   0.00 |
+                                                        |  22.22 |   0.00 |
+                                      ------------------+--------+--------+
+                                      Hispanic          |      4 |      6 |     10
+                                                        |  16.00 |  24.00 |  40.00
+                                                        |  40.00 |  60.00 |
+                                                        |  44.44 |  37.50 |
+                                      ------------------+--------+--------+
+                                      Other Race        |      1 |      5 |      6
+                                                        |   4.00 |  20.00 |  24.00
+                                                        |  16.67 |  83.33 |
+                                                        |  11.11 |  31.25 |
+                                      ------------------+--------+--------+
+                                      Total                    9       16       25
+                                                           36.00    64.00   100.00
+
