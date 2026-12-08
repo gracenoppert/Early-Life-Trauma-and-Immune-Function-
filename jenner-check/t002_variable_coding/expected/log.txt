@@ -1,0 +1,139 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*************************************LIFE HISTORIES PROJECT: VARAIBLE CODING*************************************/
+5          /*DATE OF SET UP: 3.23.21*/
+6          /*Date last modified: 4.18.22*/
+7
+8
+9          /*Location of data*/
+10
+11         options nofmterr;
+12         /* mock stand-in for the restricted HRS file hrs.lh_full_2022 */
+13         data total;
+14         input LH2A_15 LH2A_17 LH2B_15 LH2B_17 LH2C_15 LH2C_17 LH2E_15 LH2E_17 LH2F_15 LH2G_17 LH2G_15 LH2H_17 PCMVGINT pcmvge PIL6 pcrp PTNFR1 PVBSWGTR R13SMOKEN R13SMOKEV RAMEDUC RAFEDUC raedyrs RARACEM RAHISPAN R13MSTAT R13BMI vbs16valid vbs16consent vbs16elig life_history_valid vbs16select PWHY0RWT hhidpn r13conde R13agey_b ragender raeduc birthyr R13ADLC R13HLTC R13SHLTC;
+15         datalines;
+46         ;
+47         run;
+NOTE: DATA WORK.TOTAL
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.TOTAL has 30 observations and 42 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+48
+49
+50
+51
+52         /*Formats*/
+53
+54         proc format;
+55         	value parent_edf
+56         					0 = "8 years or less"
+57         					1 = "9-11 years"
+58         					2 = "HS Graduate"
+59         					3 = "Greater than HS";
+60
+61         	value racef
+62         					0 = "White"
+63         					1 = "Black"
+64         					2 = "Hispanic"
+65         					3 = "Other" ;
+66         	value eduf
+67         					0 = "8 years or less"
+68         					1 = "9-11 years"
+69         					2 = "HS Graduate"
+70         					3 = "Greater than HS";
+71         	value smokef
+72         					0 = "Never Smoker"
+73         					1 = "Ever Smoker"
+74         					2 = "Current Smoker" ;
+75         	value genderf
+76         					1 = "Male"
+77         					2 = "Female" ;
+78         run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: Format PARENT_EDF has been output.
+NOTE: Format RACEF has been output.
+NOTE: Format EDUF has been output.
+NOTE: Format SMOKEF has been output.
+NOTE: Format GENDERF has been output.
+79
+80
+81
+82
+83
+84
+85         /*******************Life before age 16******************************************/
+86
+87         data total1;
+88         set total;
+89
+90         if LH2A_15 = . and LH2A_17 = . then orphanage16 = . ;
+91         else if LH2A_15 = 1 or  LH2A_17 = 1 then orphanage16 = 1;
+92         else orphanage16 = 0;
+93
+94         if LH2B_15 = . and LH2B_17 = . then foster16 = . ;
+95         else if LH2B_15 = 1 or  LH2B_17 = 1 then foster16 = 1;
+96         else foster16 = 0;
+97
+98         if LH2C_15 = . and LH2C_17 = . then boardingsch16 = . ;
+99         else if LH2C_15 = 1 or  LH2C_17 = 1 then boardingsch16 = 1;
+100        else boardingsch16 = 0;
+101
+102        if LH2E_15 = . and LH2E_17 = . then parentdeath16 = . ;
+103        else if LH2E_15 = 1 or  LH2E_17 = 1 then parentdeath16 = 1;
+104        else parentdeath16 = 0;
+105
+106        if LH2F_15 = . and LH2G_17 = . then mother_sep16 = . ;
+107        else if LH2F_15 = 1 or  LH2G_17 = 1 then mother_sep16 = 1;
+108        else mother_sep16 = 0;
+109
+110        if LH2G_15 = . and LH2H_17 = . then father_sep16 = . ;
+111        else if LH2G_15 = 1 or  LH2H_17 = 1 then father_sep16 = 1;
+112        else father_sep16 = 0;
+113
+114
+115        run;
+NOTE: DATA WORK.TOTAL1
+
+
+NOTE: There were 30 observations read from the data set WORK.TOTAL.
+NOTE: The data set WORK.TOTAL1 has 30 observations and 48 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+116
+117
+118
+119        /***********************************CODING BINARY INDICATORS OF DEATH AND SEPERATION**********************8*/
+120
+121        data total2;
+122        set total1;
+123        if orphanage16 = . and foster16 = . and parentdeath16 = . then p_death = . ;
+124        else p_death = sum (orphanage16, foster16, parentdeath16);
+125
+126        if mother_sep16 = . and father_sep16 = . then p_sep = . ;
+127        else p_sep = sum (mother_sep16, father_sep16);
+128        run;
+NOTE: DATA WORK.TOTAL2
+
+
+NOTE: There were 30 observations read from the data set WORK.TOTAL1.
+NOTE: The data set WORK.TOTAL2 has 30 observations and 50 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+129
+130        proc freq data=total2;
+131        table p_death p_sep / missing;
+132        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+133
+134
+135

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-08T17:39:26.252690Z",
+  "_captured_run_id": "r_fee3cda7fee546239d8764ff85dec7b4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TOTAL has 30 observations and 42 variables.",
+    "NOTE: There were 30 observations read from the data set WORK.TOTAL.",
+    "NOTE: The data set WORK.TOTAL1 has 30 observations and 48 variables.",
+    "NOTE: There were 30 observations read from the data set WORK.TOTAL1."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

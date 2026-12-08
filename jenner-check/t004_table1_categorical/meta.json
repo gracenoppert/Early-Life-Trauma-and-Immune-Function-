@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_table1_categorical",
+  "source_file": "Table1Coding_V1.sas",
+  "source_blob_sha": "b24a3bceadcc1ba6a635e68b60d270deb93f0619",
+  "source_commit": "5a2b90a8ba305b868e70df38ca9565fd46af8920",
+  "notes": "Table 1 coding: PROC FORMAT plus the PROC FREQ cross-tabs and the race-stratified SURVEYMEANS. Mock 30-row stand-in for the restricted HRS file; libname/set line replaced, analysis steps unchanged."
+}

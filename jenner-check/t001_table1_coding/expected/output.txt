@@ -1,0 +1,125 @@
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.LH                Observations          30
+                          Member Type          DATA                   Variables             19
+                          Engine               PARQUET                Indexes               0
+                          Created              12/08/2026 17:39:21    Deleted Observations  0
+                          Last Modified        12/08/2026 17:39:21    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+  Filename           /tmp/work/r_7e5f93b66d3b44619cc4f7bea586888d/work/fb222a4c-ebeb-49f3-84f9-2e0017eefbff/lh.parquet
+  Release Created    1.5.137
+  Host Created       LINUX
+  Inode Number       15534946
+  Access Permission  rw-r--r--
+  File Size (bytes)  12878
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                             #    Variable      Type    Len
+
+                                            18    edu           Num       8
+                                            12    eligiblev2    Num       8
+                                             1    ln_cmv        Num       8
+                                             2    ln_crp        Num       8
+                                             4    ln_il6        Num       8
+                                             3    ln_tnf        Num       8
+                                            17    parent_ed     Num       8
+                                            13    pdeath_bin    Num       8
+                                            14    psep_bin      Num       8
+                                            11    PVBSWGTR      Num       8
+                                             9    R13ADLC       Num       8
+                                             5    R13AGEY_B     Num       8
+                                            10    R13BMI        Num       8
+                                             8    R13CONDE      Num       8
+                                             7    R13HLTC       Num       8
+                                             6    R13SHLTC      Num       8
+                                            16    race_eth      Num       8
+                                            15    RAgender      Num       8
+                                            19    smoke         Num       8
+
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     2
+
+
+                                               The SURVEYMEANS Procedure
+
+     Data Summary
+
+     Number of Observations              25
+     Sum of Weights                      115444.9
+
+Statistics
+Variable                N    N Miss            Mean  Std Error of Mean
+----------------------------------------------------------------------
+ln_cmv                 25         0        3.416035           0.344917
+ln_crp                 25         0        0.747286           0.183621
+ln_tnf                 25         0        7.058978           0.127497
+ln_il6                 25         0        1.258310           0.188102
+R13AGEY_B              25         0       76.972091           1.820985
+R13SHLTC               25         0        1.720549           0.236443
+R13HLTC                25         0        1.498023           0.311699
+R13CONDE               25         0        2.488685           0.458713
+R13ADLC                25         0        1.292290           0.293319
+----------------------------------------------------------------------
+
+
+                                                   The Jenner System               17:39 Tuesday, December 8, 2026     3
+
+
+                                               The SURVEYMEANS Procedure
+
+     Data Summary
+
+     Number of Observations              25
+     Sum of Weights                      115444.9
+
+Statistics
+Variable                N    N Miss            Mean  Std Error of Mean
+----------------------------------------------------------------------
+ln_cmv                 25         0        3.416035           0.344917
+ln_crp                 25         0        0.747286           0.183621
+ln_tnf                 25         0        7.058978           0.127497
+ln_il6                 25         0        1.258310           0.188102
+R13AGEY_B              25         0       76.972091           1.820985
+R13SHLTC               25         0        1.720549           0.236443
+R13HLTC                25         0        1.498023           0.311699
+R13CONDE               25         0        2.488685           0.458713
+R13ADLC                25         0        1.292290           0.293319
+R13BMI                 25         0       30.869876           1.344832
+----------------------------------------------------------------------
+
+Statistics for pdeath_bin Domains
+  pdeath_bin  Variable                N    N Miss            Mean  Std Error of Mean
+------------------------------------------------------------------------------------
+           0  ln_cmv                 13         0        3.402603           0.492301
+           0  ln_crp                 13         0        0.935484           0.198079
+           0  ln_tnf                 13         0        7.074528           0.162133
+           0  ln_il6                 13         0        1.275110           0.266465
+           0  R13AGEY_B              13         0       75.094927           2.312806
+           0  R13SHLTC               13         0        1.671277           0.283063
+           0  R13HLTC                13         0        1.912501           0.378422
+           0  R13CONDE               13         0        1.996809           0.547829
+           0  R13ADLC                13         0        1.591650           0.391752
+           0  R13BMI                 13         0       29.836670           1.876771
+           1  ln_cmv                 12         0        3.434819           0.457312
+           1  ln_crp                 12         0        0.484113           0.297525
+           1  ln_tnf                 12         0        7.037235           0.205042
+           1  ln_il6                 12         0        1.234817           0.253945
+           1  R13AGEY_B              12         0       79.597083           2.494571
+           1  R13SHLTC               12         0        1.789450           0.406925
+           1  R13HLTC                12         0        0.918424           0.404339
+           1  R13CONDE               12         0        3.176516           0.704998
+           1  R13ADLC                12         0        0.873671           0.394954
+           1  R13BMI                 12         0       32.314692           1.696718
+------------------------------------------------------------------------------------
+
+

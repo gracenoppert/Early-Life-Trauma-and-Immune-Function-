@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_variable_coding",
+  "source_file": "VariableCodingV1.sas",
+  "source_blob_sha": "0da00e4389e1a986b0db6a35722e80e390161023",
+  "source_commit": "5a2b90a8ba305b868e70df38ca9565fd46af8920",
+  "notes": "Variable coding: life-before-16 indicators and the parental death/separation sums, with their PROC FREQ checks. Mock 30-row stand-in for the restricted HRS file; libname/set replaced by an inline datalines step, analysis steps unchanged."
+}
